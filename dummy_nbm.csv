@@ -1,0 +1,11 @@
+Responden,Departemen,Leher Atas,Leher Bawah,Bahu Kiri,Bahu Kanan,Lengan Atas Kiri,Punggung,Lengan Atas Kanan,Pinggang,Pantat,Bokong,Siku Kiri,Siku Kanan,Lengan Bawah Kiri,Lengan Bawah Kanan,Pergelangan Tangan Kiri,Pergelangan Tangan Kanan,Tangan Kiri,Tangan Kanan,Paha Kiri,Paha Kanan,Lutut Kiri,Lutut Kanan,Betis Kiri,Betis Kanan,Pergelangan Kaki Kiri,Pergelangan Kaki Kanan,Kaki Kiri,Kaki Kanan
+R01,Produksi,3,3,2,3,2,4,2,4,2,2,1,2,2,3,2,3,2,3,1,1,2,2,3,3,2,2,2,2
+R02,Gudang,2,2,3,4,3,4,4,4,3,2,2,3,2,3,2,3,2,2,2,2,3,3,3,3,2,2,2,2
+R03,Administrasi,4,4,3,3,2,3,2,3,2,2,1,2,2,3,3,4,2,3,1,1,1,1,1,1,1,1,1,1
+R04,Produksi,2,2,2,2,1,3,2,3,1,1,1,1,1,2,1,2,1,1,1,1,1,1,2,2,1,1,1,1
+R05,Gudang,3,3,3,3,3,4,3,4,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,2,2,3,3
+R06,Maintenance,3,4,4,4,3,4,3,4,2,2,3,3,3,3,3,3,3,3,2,2,3,3,2,2,2,2,2,2
+R07,Administrasi,2,2,1,2,1,2,1,2,1,1,1,1,1,1,2,2,1,2,1,1,1,1,1,1,1,1,1,1
+R08,Produksi,3,3,3,4,2,4,3,4,2,2,2,2,2,3,2,3,2,3,2,2,2,2,3,3,2,2,2,2
+R09,Quality Control,3,3,2,2,1,3,1,3,1,1,1,1,1,2,2,3,1,2,1,1,1,1,2,2,1,1,1,1
+R10,Maintenance,2,3,3,3,2,3,2,3,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2

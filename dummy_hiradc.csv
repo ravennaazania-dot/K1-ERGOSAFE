@@ -1,0 +1,11 @@
+Aktivitas,Bahaya,Risiko,Kemungkinan,Keparahan,Pengendalian
+Pengoperasian mesin potong,Bagian berputar tanpa pelindung,Luka terpotong atau amputasi,3,5,Pasang machine guarding dan SOP penggunaan APD
+Pengangkatan material manual,Beban berat dan postur membungkuk,Cedera punggung dan gangguan muskuloskeletal,,,Gunakan alat bantu angkat dan pelatihan ergonomi
+Pengelasan logam,Percikan api dan asap las,Luka bakar dan gangguan pernapasan,4,3,Gunakan apron kulit dan respirator serta ventilasi lokal
+Penyimpanan bahan kimia,Tumpahan cairan korosif,,,,Sediakan MSDS dan spill kit serta gunakan sarung tangan kimia
+Bekerja di ketinggian,Permukaan tidak stabil,Jatuh dari ketinggian,3,5,Gunakan full body harness dan pemeriksaan perancah
+Pekerjaan administrasi komputer,Postur duduk tidak ergonomis,Nyeri leher dan sindrom lorong karpal,4,2,Atur ketinggian meja kursi dan istirahat peregangan berkala
+Pengoperasian forklift,Lalu lintas pekerja di area gudang,Tertabrak forklift,,,
+Pembersihan lantai pabrik,Lantai licin dan basah,Terpeleset dan jatuh,4,3,Pasang rambu peringatan lantai basah dan gunakan sepatu anti slip
+Perawatan panel listrik,Arus listrik tegangan tinggi,Tersengat listrik dan kebakaran,2,,Terapkan prosedur Lockout Tagout (LOTO)
+Penggunaan kompresor udara,Kebisingan di atas ambang batas,Penurunan pendengaran,4,3,Gunakan earplug atau earmuff dan rotasi jam kerja
